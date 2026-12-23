@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>w98免费在线观看国语版_影视资源在线播放_高清国语电影电视剧</title>
+<meta name="description" content="w98免费在线观看国语版，汇集高清国语电影、电视剧、综艺与纪录片，在线流畅播放，多端适配，片单分类清晰，随时随地畅享国语影视内容。">
+<meta name="keywords" content="w98免费在线观看国语版,w98影视,国语版在线观看,高清电影在线播放,电视剧国语版">
+<link rel="canonical" href="https://www.w98-play.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#122f8c;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#131a2a;
+  --ink-2:#3b465e;
+  --ink-3:#6a7590;
+  --line:#dde3f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1a9b6c;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(19,26,42,.08);
+  --shadow-hover:0 16px 40px rgba(18,47,140,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,#3d78ff 60%,var(--accent) 100%);
+  color:#fff;font-size:.78rem;display:grid;place-items:center;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,79,216,.35);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-list a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;position:relative;
+}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:50%;translate:-50%;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;
+}
+.nav-toggle span{top:50%;margin-top:-1px}
+.nav-toggle span::before{top:-6px;left:0;translate:0}
+.nav-toggle span::after{top:6px;left:0;translate:0}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;rotate:45deg}
+.nav-toggle[aria-expanded="true"] span::after{top:0;rotate:-45deg}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 500px at 82% -10%,rgba(31,79,216,.35),transparent 60%),
+    linear-gradient(160deg,#0d1b3e 0%,#16307a 45%,#1f4fd8 100%);
+  color:#eaf0ff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,122,69,.28),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.15rem);line-height:1.22;margin:.9rem 0 .8rem;font-weight:800;
+  text-wrap:balance;
+}
+.hero h1 em{font-style:normal;color:#ffc9a8}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#cdd9ff;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#3a1500;box-shadow:0 8px 22px rgba(255,122,69,.36)}
+.btn-primary:hover{background:#ff8c5e}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#b9c8f5}
+.hero-visual{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+  box-shadow:0 20px 50px rgba(3,10,30,.35);
+}
+.hero-visual figure{margin:0}
+.hero-visual img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;background:#0b1a3a}
+.hero-visual figcaption{font-size:.85rem;color:#c3d0f7;margin-top:.7rem;display:flex;justify-content:space-between;gap:.6rem}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.3;margin:0 0 .6rem;font-weight:800;letter-spacing:.01em}
+.section-head p{margin:0;color:var(--ink-3)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* toolbar / filter */
+.toolbar{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.6rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem}
+.search-box input{
+  flex:1;border:0;background:transparent;font:inherit;color:var(--ink);padding:.4rem 0;min-width:0;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem 1rem;font:inherit;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .95rem;font:inherit;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-msg{font-size:.9rem;color:var(--ink-3);margin:.2rem 0 1rem;min-height:1.4em}
+.empty-state{display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-state.show{display:block}
+
+/* card grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d4f7}
+.card-thumb{position:relative;overflow:hidden;background:#e9eefb;aspect-ratio:16/10}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(10,22,52,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:8px;letter-spacing:.03em;
+}
+.badge.accent{background:var(--accent);color:#3a1500;font-weight:700}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin:0 0 .4rem;line-height:1.45;font-weight:700}
+.card-body p{font-size:.9rem;color:var(--ink-3);margin:0 0 .9rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--ink-3);margin-bottom:.8rem;flex-wrap:wrap}
+.star{color:#f2a20c}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px solid var(--line);padding-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .7rem;font:inherit;font-size:.85rem;cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b84408}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* editorial */
+.editorial{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.ed-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.ed-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.ed-card .num{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);display:block;margin-bottom:.6rem}
+.ed-card h3{font-size:1.12rem;margin:0 0 .6rem}
+.ed-card p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+.split ul{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.65rem}
+.split ul li{display:flex;gap:.6rem;font-size:.96rem;color:var(--ink-2)}
+.split ul li::before{content:"";flex:0 0 auto;width:8px;height:8px;margin-top:.62rem;border-radius:3px;background:var(--brand)}
+.split h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;font-weight:800}
+.split p{color:var(--ink-2);margin:0 0 .5rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:58rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;font:inherit;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.faq-q .plus{flex:0 0 auto;font-size:1.2rem;line-height:1;color:var(--brand);transition:rotate .22s}
+.faq-item[open-state="true"] .plus{rotate:45deg}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item[open-state="true"] .faq-a{display:block}
+
+/* timeline */
+.timeline{display:grid;gap:1.1rem;border-left:2px solid var(--line);padding-left:1.4rem;max-width:44rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-1.75rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.tl-item time{font-size:.84rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.tl-item h3{font-size:1.05rem;margin:.2rem 0 .3rem}
+.tl-item p{margin:0;font-size:.94rem;color:var(--ink-3)}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#3d78ff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(18,47,140,.28);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.cta-band p{margin:0;color:#cfdbff}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:180px;border:0;border-radius:999px;padding:.8rem 1.1rem;font:inherit;
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-note{font-size:.82rem;color:#c0cffa;margin-top:.7rem}
+.form-tip{font-size:.9rem;margin-top:.6rem;min-height:1.3em;color:#ffd8c2;font-weight:600}
+
+/* footer */
+.site-footer{background:#0c1526;color:#a9b6d0;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#a9b6d0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;margin:.6rem 0 0;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.84rem;color:#7f8db0;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.1rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;translate:-50% 0;background:#131a2a;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;visibility:hidden;transition:.25s;z-index:200;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;translate:-50% -6px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{height:60px}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:60px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(19,26,42,.08);
+  }
+  .main-nav.open{max-height:420px}
+  .nav-list{flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem}
+  .nav-list a{padding:.7rem .9rem}
+  .toolbar{grid-template-columns:1fr;padding:.9rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .card-body{padding:.8rem}
+  .card-body h3{font-size:.95rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .logo{font-size:1.15rem}
+  .card-grid{grid-template-columns:1fr 1fr}
+  .card-body p{display:none}
+  .btn{padding:.68rem 1.2rem;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home" aria-label="w98免费在线观看国语版 首页">
+      <span class="logo-mark" aria-hidden="true">W98</span>
+      w98免费在线观看国语版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#home" class="is-active">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#editorial">内容解析</a></li>
+        <li><a href="#timeline">上线动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">国语配音 · 高清画质 · 多端同步</span>
+        <h1 id="heroTitle">w98免费在线观看国语版，<em>把国语影视</em>装进日常</h1>
+        <p class="lead">从经典港式警匪到都市情感长剧，从悬念剧集到口碑纪录片，w98免费在线观看国语版为观众整理清晰片单，支持手机、平板与电脑流畅播放，国产剧集国语版、欧美电影国语配音、日本动画国语译制均有覆盖。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>国语片源条目</span></div>
+          <div><strong>18</strong><span>内容分类频道</span></div>
+          <div><strong>4K</strong><span>最高画质档位</span></div>
+          <div><strong>24h</strong><span>片单更新维护</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=80" alt="观众在客厅使用平板与大屏观看国语版影视剧的画面" width="1200" height="675" loading="eager" decoding="async">
+          <figcaption>
+            <span>本周热看 · 国语配音专题</span>
+            <span>2026年12月更新</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">片库精选</span>
+        <h2 id="libTitle">按题材、语言版本与年代筛选的国语版片单</h2>
+        <p>搜索片名即可即时过滤当前列表；点击标签切换题材。喜欢或收藏会保存到本地，方便下次继续挑选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入片名或关键词，例如：剧集、动作、纪录片" aria-label="搜索片名">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="题材筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" type="button" data-tag="电影" aria-pressed="false">电影</button>
+          <button class="chip" type="button" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" type="button" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        </div>
+      </div>
+
+      <p class="filter-msg" id="filterMsg" role="status" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="剧集" data-title="长夜无声 都市悬念剧集 国语版">
+          <div class="card-thumb">
+            <span class="badge accent">热播</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="长夜无声都市悬念剧集国语版海报，夜色中的城市街景" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>长夜无声 · 都市悬念剧集国语版</h3>
+            <p>三十二集主线清晰的刑侦群像剧，全程国语配音，节奏紧凑，适合通宵连看。</p>
+            <div class="card-meta"><span class="star">★ 9.1</span><span>剧集</span><span>国语配音</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1286"><span aria-hidden="true">♥</span> <span class="num">1286</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="潮汐以北 犯罪电影 国语配音">
+          <div class="card-thumb">
+            <span class="badge">电影</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="潮汐以北犯罪题材电影国语配音版海报，海边与夜色氛围" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>潮汐以北 · 犯罪电影国语配音</h3>
+            <p>港风质感与码头追捕交织的双线叙事，国语配音版本语速自然，字幕可开关。</p>
+            <div class="card-meta"><span class="star">★ 8.7</span><span>电影</span><span>125分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="842"><span aria-hidden="true">♥</span> <span class="num">842</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="星轨少年 动画电影 国语译制">
+          <div class="card-thumb">
+            <span class="badge accent">新上线</span>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=80" alt="星轨少年动画电影国语译制版画面，观众在大银幕前观影" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>星轨少年 · 动画电影国语译制</h3>
+            <p>面向全年龄段的成长冒险动画，国语译制保留角色语气特征，适合亲子一同观看。</p>
+            <div class="card-meta"><span class="star">★ 8.9</span><span>动画</span><span>双语字幕</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1532"><span aria-hidden="true">♥</span> <span class="num">1532</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="匠人十二时辰 人文纪录片 国语旁白">
+          <div class="card-thumb">
+            <span class="badge">纪录片</span>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80" alt="匠人十二时辰人文纪录片国语旁白版，手艺人专注工作的特写" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>匠人十二时辰 · 人文纪录片国语旁白</h3>
+            <p>八集短纪录片，聚焦传统工艺与街区生活，国语旁白温和克制，画面干净细腻。</p>
+            <div class="card-meta"><span class="star">★ 9.3</span><span>纪录片</span><span>8集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="604"><span aria-hidden="true">♥</span> <span class="num">604</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-title="晚风写字楼 都市情感剧 国语版">
+          <div class="card-thumb">
+            <span class="badge">剧集</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="晚风写字楼都市情感剧国语版画面，电影院座位与光影" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>晚风写字楼 · 都市情感剧国语版</h3>
+            <p>以职场与家庭双线展开的都市情感故事，对白生活化，周四晚间更新两集。</p>
+            <div class="card-meta"><span class="star">★ 8.4</span><span>剧集</span><span>更新中</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="739"><span aria-hidden="true">♥</span> <span class="num">739</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-title="雪线之上 冒险电影 国语配音">
+          <div class="card-thumb">
+            <span class="badge accent">口碑</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="雪线之上冒险电影国语配音版画面，雪山高空与人物剪影" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>雪线之上 · 冒险电影国语配音</h3>
+            <p>高海拔科研队救援题材，实景拍摄感强，国语配音与音效层次分明。</p>
+            <div class="card-meta"><span class="star">★ 8.6</span><span>电影</span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="958"><span aria-hidden="true">♥</span> <span class="num">958</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="纸飞机航线 动画剧集 国语版">
+          <div class="card-thumb">
+            <span class="badge">动画</span>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=80" alt="纸飞机航线动画剧集国语版画面，影院银幕前的观影场景" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>纸飞机航线 · 动画剧集国语版</h3>
+            <p>校园题材治愈系动画，每集十二分钟，国语版保留方言小彩蛋，适合碎片时间。</p>
+            <div class="card-meta"><span class="star">★ 9.0</span><span>动画</span><span>24集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1104"><span aria-hidden="true">♥</span> <span class="num">1104</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="城市早餐图鉴 美食纪录片 国语解说">
+          <div class="card-thumb">
+            <span class="badge accent">热看</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="城市早餐图鉴美食纪录片国语解说版，胶片放映机与胶片盘" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>城市早餐图鉴 · 美食纪录片国语解说</h3>
+            <p>走访十二座城市的街边早餐摊，国语解说松弛自然，画面色调温暖。</p>
+            <div class="card-meta"><span class="star">★ 9.2</span><span>纪录片</span><span>12集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1327"><span aria-hidden="true">♥</span> <span class="num">1327</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        没有找到匹配的片目，试试更换关键词，比如“剧集”“电影”“动画”或“纪录片”。
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">观看指南</span>
+          <h2 id="guideTitle">w98免费在线观看国语版怎么看得更顺？</h2>
+          <p>把播放体验拆成清楚的几步，就能快速找到想看的内容。片库按语言版本标记，国语配音与国语音轨分开标注，减少反复试听的时间。</p>
+          <ul>
+            <li>先按题材筛选，再用片名搜索，两步就能锁定目标。</li>
+            <li>播放前可切换清晰度，网络波动时自动降低码率，避免卡顿。</li>
+            <li>字幕与音轨可独立开关，国语配音版支持保留原始字幕。</li>
+            <li>收藏的片目保存在本地列表，换设备后可用同一账号同步。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1000&q=80" alt="用户在手机与平板间切换观看国语版影视内容的画面" width="1000" height="667" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="editorial" aria-labelledby="edTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2 id="edTitle">关于国语版影视的三点观察</h2>
+        <p>国语配音和译制并非简单替换，它对节奏、语气与地域表达都有要求。以下从观众视角整理常被问到的三个方向。</p>
+      </div>
+      <div class="editorial">
+        <div class="ed-card">
+          <span class="num">01</span>
+          <h3>国语配音的语速适配</h3>
+          <p>外语片进入国语译制时，口型对齐与语速匹配是最费工的一环。优秀的国语配音会在保留原意的基础上调整短句结构，让观众不必依赖字幕也能跟上情节。w98免费在线观看国语版在片源标注中区分“国语配音”“国语音轨”，方便观众按习惯选择。</p>
+        </div>
+        <div class="ed-card">
+          <span class="num">02</span>
+          <h3>画质与码率的取舍</h3>
+          <p>同一部影片在不同终端上的最佳清晰度并不相同。手机屏幕小于平板，过高的分辨率并不会带来明显提升，反而增加流量。本站片源提供多档清晰度，播放器会根据网络状况自动调整，家用电视端则优先选择高码率版本。</p>
+        </div>
+        <div class="ed-card">
+          <span class="num">03</span>
+          <h3>片单整理的逻辑</h3>
+          <p>片单不是简单堆砌，而是按“题材—年代—语言版本”三层组织。热门剧集、口碑电影与纪录片分区展示，更新节奏稳定。观众在筛选时可以先看标签，再进入详情，减少无效点击，也让新上线的国语版内容更快被看到。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt-bg" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">上线动态</span>
+        <h2 id="tlTitle">近期片单与版本更新记录</h2>
+        <p>围绕国语版片源的上新、音轨修订和分类调整，记录近期的关键变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>新增“国语译制动画”专题</h3>
+          <p>整理十四部适合全年龄观看的国语译制动画，补充了画面截图与配音说明，便于家长挑选。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>电影频道音轨标注细化</h3>
+          <p>电影类目下的国语配音条目统一标注配音版本，并增加时长信息，减少重复试看。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>纪录片分区扩容</h3>
+          <p>纪录片分类新增人文、美食、自然三个子标签，旁白语言与集数同步展示，检索更直观。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>移动端播放体验优化</h3>
+          <p>小屏设备默认启用低码率起播，首帧时间缩短，并支持手势调节音量与亮度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">观看与使用相关问答</h2>
+        <p>点击问题即可展开答案，内容涵盖账号、音轨、收藏与反馈等常见场景。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">w98免费在线观看国语版需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">浏览片单和试看内容无需注册。若希望跨设备同步收藏与观看进度，可以注册账号并登录，同步数据加密存储，可随时在设置中清除。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国语配音和国语音轨有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">国语配音指影片原声被替换为国语对白，通常与画面口型尽量对齐；国语音轨则指作品本身包含国语音轨，可为原声演出或多种配音版本的其中一轨。片单中会分别标注，按需选择即可。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿应该怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以先在播放器内手动降低清晰度，或切换到较稳定的网络环境。系统默认开启自适应码率，如仍不流畅，建议关闭后台占用带宽的应用后重新载入页面。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的片目会过期失效吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">收藏记录保存在本地与账号两端，不会随浏览器缓存清理而丢失。若某条片源因版权或维护暂时下架，收藏项会标注状态并保留记录。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈片源问题或推荐新片？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可在页面底部联系邮箱提交片名与问题描述，或填写订阅表单留下微信号，我们会在两个工作日内回复并安排片源核查。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅每周国语版片单</h2>
+          <p>每周四推送新上线的国语配音剧集、电影与纪录片，附简要点评，帮助你在两分钟内决定今晚看什么。</p>
+          <p class="cta-note">我们只发送片单内容，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="输入邮箱，例如 name@mail.com" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <div class="form-tip" id="subTip" role="status" aria-live="polite" style="flex-basis:100%"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>w98免费在线观看国语版</h4>
+        <p>专注国语版影视内容的整理与推荐平台，覆盖国语配音电影、国语译制动画、剧集与纪录片，多端适配，片单分类清晰，帮助观众高效找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#editorial">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#library">国语配音剧集</a></li>
+          <li><a href="#library">国语配音电影</a></li>
+          <li><a href="#library">国语译制动画</a></li>
+          <li><a href="#library">国语旁白纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#timeline">上线动态</a></li>
+          <li><a href="#library">片单反馈</a></li>
+          <li><a href="#home">版权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 w98免费在线观看国语版 · 内容仅供学习交流</span>
+      <span>国语版影视内容整理与推荐平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var mainNav=document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=navToggle.getAttribute("aria-expanded")==="true";
+    navToggle.setAttribute("aria-expanded",String(!open));
+    mainNav.classList.toggle("open",!open);
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"){
+      navToggle.setAttribute("aria-expanded","false");
+      mainNav.classList.remove("open");
+      document.querySelectorAll(".nav-list a").forEach(function(a){a.classList.remove("is-active");});
+      e.target.classList.add("is-active");
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById("toast");
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2000);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById("searchInput");
+  var searchBtn=document.getElementById("searchBtn");
+  var chips=Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards=Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var filterMsg=document.getElementById("filterMsg");
+  var emptyState=document.getElementById("emptyState");
+  var currentTag="all";
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.getAttribute("data-title")||"").toLowerCase();
+      var tag=card.getAttribute("data-tag")||"";
+      var text=card.textContent.toLowerCase();
+      var tagOk=(currentTag==="all")||(tag===currentTag);
+      var kwOk=(!kw)||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var visible=tagOk&&kwOk;
+      card.style.display=visible?"":"none";
+      if(visible)shown++;
+    });
+    emptyState.classList.toggle("show",shown===0);
+    if(kw){
+      filterMsg.textContent="关键词“"+searchInput.value.trim()+"”共匹配到 "+shown+" 条片目。";
+    }else if(currentTag!=="all"){
+      filterMsg.textContent="当前分类："+currentTag+"，共 "+shown+" 条片目。";
+    }else{
+      filterMsg.textContent="当前展示全部片目，共 "+shown+" 条。";
+    }
+  }
+  searchBtn.addEventListener("click",applyFilter);
+  searchInput.addEventListener("input",applyFilter);
+  searchInput.addEventListener("keydown",function(e){
+    if(e.key==="Enter"){e.preventDefault();applyFilter();}
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener("click",function(){
+      chips.forEach(function(c){c.setAttribute("aria-pressed","false");});
+      chip.setAttribute("aria-pressed","true");
+      currentTag=chip.getAttribute("data-tag");
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var numEl=btn.querySelector(".num");
+      var count=parseInt(btn.getAttribute("data-count")||"0",10);
+      if(btn.classList.contains("liked")){
+        count=Math.max(0,count-1);
+        btn.classList.remove("liked");
+        btn.setAttribute("aria-pressed","false");
+      }else{
+        count=count+1;
+        btn.classList.add("liked");
+        btn.setAttribute("aria-pressed","true");
+        showToast("已点赞，感谢你的支持");
+      }
+      btn.setAttribute("data-count",String(count));
+      numEl.textContent=String(count);
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var on=btn.classList.toggle("saved");
+      btn.setAttribute("aria-pressed",String(on));
+      var label=btn.querySelector(".label");
+      label.textContent=on?"已收藏":"收藏";
+      var icon=btn.querySelector("span[aria-hidden]");
+      if(icon)icon.textContent=on?"★":"☆";
+      showToast(on?"已加入收藏列表":"已取消收藏");
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q=item.querySelector(".faq-q");
+    item.setAttribute("open-state","false");
+    q.addEventListener("click",function(){
+      var open=item.getAttribute("open-state")==="true";
+      item.setAttribute("open-state",String(!open));
+      q.setAttribute("aria-expanded",String(!open));
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm=document.getElementById("subForm");
+  var subTip=document.getElementById("subTip");
+  subForm.addEventListener("submit",function(e){
+    e.preventDefault();
+    var val=document.getElementById("subEmail").value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!val){
+      subTip.textContent="请先填写邮箱地址。";
+      subTip.style.color="#ffd8c2";
+      return;
+    }
+    if(!ok){
+      subTip.textContent="邮箱格式似乎不正确，请检查后再试。";
+      subTip.style.color="#ffd8c2";
+      return;
+    }
+    subTip.textContent="订阅成功，每周四的国语版片单将发送到 "+val+"。";
+    subTip.style.color="#c9f5df";
+    subForm.reset();
+    showToast("订阅成功，欢迎加入片单推送");
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.w98-play.example/#website",
+      "url":"https://www.w98-play.example/",
+      "name":"w98免费在线观看国语版",
+      "inLanguage":"zh-CN",
+      "description":"国语版影视内容整理与推荐平台，覆盖国语配音电影、剧集、动画与纪录片。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.w98-play.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.w98-play.example/#brand",
+      "name":"w98免费在线观看国语版",
+      "url":"https://www.w98-play.example/",
+      "description":"专注国语版影视在线观看体验的内容整理平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"w98免费在线观看国语版需要注册账号吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"浏览片单和试看内容无需注册。若希望跨设备同步收藏与观看进度，可以注册账号并登录。"}
+        },
+        {
+          "@type":"Question",
+          "name":"国语配音和国语音轨有什么区别？",
+          "acceptedAnswer":{"@type":"Answer","text":"国语配音指影片原声被替换为国语对白；国语音轨指作品本身包含国语音轨，可为原声演出或多种配音版本的其中一轨。"}
+        },
+        {
+          "@type":"Question",
+          "name":"播放时出现卡顿应该怎么处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"可手动降低清晰度或切换到较稳定的网络环境，系统默认开启自适应码率。"}
+        },
+        {
+          "@type":"Question",
+          "name":"收藏的片目会过期失效吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"收藏记录保存在本地与账号两端，不会随浏览器缓存清理丢失，下架片源会标注状态。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何反馈片源问题或推荐新片？",
+          "acceptedAnswer":{"@type":"Answer","text":"可通过页面底部联系邮箱提交片名与问题描述，或填写订阅表单留下联系方式。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
