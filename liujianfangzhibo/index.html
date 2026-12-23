@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六间房直播_六间房直播官网入口_秀场互动直播平台</title>
+<meta name="description" content="六间房直播是集秀场才艺、互动连麦、粉丝团与主播排行榜于一体的在线直播平台，提供高清直播观看、开播入驻与实时榜单查询。">
+<meta name="keywords" content="六间房直播,六间房直播官网,秀场直播,才艺直播,互动连麦">
+<link rel="canonical" href="https://www.6.cn/">
+<meta property="og:title" content="六间房直播_六间房直播官网入口_秀场互动直播平台">
+<meta property="og:description" content="六间房直播聚合秀场才艺、互动连麦、粉丝团与主播榜单，支持高清观看与主播开播入驻。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "六间房直播",
+  "url": "https://www.6.cn/",
+  "description": "六间房直播是集秀场才艺、互动连麦、粉丝团与主播排行榜于一体的在线直播平台。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.6.cn/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "六间房直播",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/liujianfang-logo/200/60"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6c2bd9;
+  --brand-2:#a855f7;
+  --accent:#ff5a7a;
+  --deep:#171233;
+  --ink:#241f3d;
+  --muted:#6b6785;
+  --line:#e6e2f5;
+  --bg:#f6f4fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(44,22,103,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(108,43,217,.35);
+}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.2rem;
+}
+.nav a{
+  padding:.5rem .75rem;border-radius:10px;font-size:.95rem;color:var(--ink);
+  transition:.2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus{background:#efe9fc;color:var(--brand)}
+.nav a.active{color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.menu-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  width:2.6rem;height:2.6rem;border-radius:12px;font-size:1.2rem;color:var(--brand);
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(168,85,247,.28),transparent 60%),
+    radial-gradient(700px 400px at 92% 8%,rgba(255,90,122,.22),transparent 62%),
+    linear-gradient(160deg,#1b1740,#2a1a5c 55%,#3a1d6b);
+  color:#fff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(168,85,247,.35),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:2;
+}
+.pill{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;color:#e9dfff;
+}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:#38e57b;box-shadow:0 0 0 4px rgba(56,229,123,.2)}
+h1{margin:.9rem 0 .8rem;font-size:clamp(1.8rem,3.4vw,2.9rem);line-height:1.28;font-weight:800;letter-spacing:.5px}
+h1 span{background:linear-gradient(90deg,#ffd66b,#ff8fab 55%,#c9a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.02rem;color:#d8cff2;max-width:46ch;margin:0 0 1.5rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;box-shadow:0 10px 24px rgba(255,90,122,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,90,122,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#bcb0dd}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 26px 60px rgba(0,0,0,.4);
+  background:#2c2258;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.live-badge{
+  position:absolute;top:1rem;left:1rem;display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,40,80,.92);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.28rem .7rem;border-radius:999px;
+}
+.live-badge i{width:.45rem;height:.45rem;border-radius:50%;background:#fff;animation:pulse 1.3s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+.visual-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  background:linear-gradient(to top,rgba(20,15,45,.95),transparent);
+  color:#fff;
+}
+.visual-caption strong{display:block;font-size:1rem}
+.visual-caption small{color:#c8bde6;font-size:.8rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.3vw,1.95rem);line-height:1.4;margin:.2rem 0 .6rem;font-weight:800}
+h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.9rem;color:var(--ink);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(108,43,217,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .95rem;
+}
+.search-box input{
+  border:0;outline:0;font-size:.92rem;width:11rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:700;
+}
+.search-hint{width:100%;font-size:.88rem;color:var(--muted);min-height:1.4rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+
+/* Room card */
+.room{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.25s;border:1px solid #f0ecfb;
+  display:flex;flex-direction:column;
+}
+.room:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(44,22,103,.16)}
+.room-thumb{position:relative;overflow:hidden}
+.room-thumb img{aspect-ratio:16/10;object-fit:cover;transition:.4s}
+.room:hover .room-thumb img{transform:scale(1.06)}
+.tag-live{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,40,80,.94);color:#fff;
+  font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.tag-cat{
+  position:absolute;right:.7rem;top:.7rem;background:rgba(23,18,51,.75);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.room-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.room-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.room-meta{display:flex;align-items:center;gap:.75rem;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.room-actions{display:flex;gap:.5rem;padding:0 1.15rem 1.15rem}
+.act{
+  flex:1;border:1px solid var(--line);background:#faf9ff;border-radius:10px;
+  padding:.45rem .3rem;font-size:.85rem;color:var(--ink);transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fff0f4;border-color:#ff8fab;color:#e0345a;font-weight:700}
+.act.saved{background:#eef4ff;border-color:#8ab4ff;color:#2456c9;font-weight:700}
+
+/* Feature panels */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.panel{
+  background:linear-gradient(160deg,#ffffff,#f7f4ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+}
+.panel p{margin:.3rem 0 0;color:var(--muted);font-size:.95rem}
+.panel-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  font-size:1.15rem;margin-bottom:.8rem;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+
+/* Ranking */
+.rank-list{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid #f0ecfb}
+.rank-row{
+  display:grid;grid-template-columns:3rem 1fr auto;gap:1rem;align-items:center;
+  padding:1rem 1.2rem;border-bottom:1px solid #f2eefc;transition:.2s;
+}
+.rank-row:last-child{border-bottom:0}
+.rank-row:hover{background:#faf8ff}
+.rank-no{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#efe9fc;color:var(--brand);
+}
+.rank-row:nth-child(1) .rank-no{background:linear-gradient(135deg,#ffb02e,#ff7a45);color:#fff}
+.rank-row:nth-child(2) .rank-no{background:linear-gradient(135deg,#b9c4d8,#8f9bb3);color:#fff}
+.rank-row:nth-child(3) .rank-no{background:linear-gradient(135deg,#e29a6a,#c47a4b);color:#fff}
+.rank-name{font-weight:700}
+.rank-name small{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.rank-score{font-weight:800;color:var(--brand);font-size:.95rem}
+
+/* Editorial article */
+.article{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid #f0ecfb;padding:1.9rem 2rem;
+}
+.article p{color:#3c3660;margin:0 0 1rem}
+.article p:last-child{margin-bottom:0}
+.article strong{color:var(--brand)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--brand);font-weight:800;transition:.25s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(135deg,#241a52,#3d1f74 55%,#6c2bd9);
+  color:#fff;border-radius:24px;padding:2.4rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 50px rgba(60,25,140,.35);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#d3c8f0;margin:0 0 1.2rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:12rem;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);
+  border-radius:12px;padding:.75rem 1rem;color:#fff;font-size:.95rem;outline:0;
+}
+.cta-form input::placeholder{color:#b8aad8}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+
+/* Footer */
+.site-footer{background:#171233;color:#c9c1e4;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#a79fc4;margin:.6rem 0 0;max-width:36ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.83rem;color:#8f87ab;
+}
+
+/* Toast + Back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#171233;color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 22px rgba(108,43,217,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:grid;place-items:center}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;gap:.2rem;display:none;
+    box-shadow:0 16px 30px rgba(44,22,103,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  section{padding:2.2rem 0}
+  .hero{padding:2.4rem 0 2.8rem}
+  .grid-3,.grid-2,.feature-grid{grid-template-columns:1fr}
+  .article{padding:1.4rem 1.2rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.7rem}
+  .rank-row{grid-template-columns:2.4rem 1fr;gap:.7rem}
+  .rank-score{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="六间房直播首页">
+      <span class="logo-mark">6</span>
+      <span>六间房直播</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#rooms">热门直播间</a>
+      <a href="#features">平台特色</a>
+      <a href="#rank">主播榜单</a>
+      <a href="#story">直播生态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">主播入驻</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span>每晚 20:00 黄金档 · 在线直播间实时更新</span>
+      <h1>六间房直播：<span>秀场才艺与互动连麦</span>的线上舞台</h1>
+      <p class="lead">从唱歌、跳舞到乐器独奏、国风戏曲与脱口秀，六间房直播把分散在各地的才艺主播汇聚到同一个直播间。观众可以弹幕互动、连麦点歌、加入粉丝团，主播则依靠实时榜单与礼物分成获得成长空间。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#rooms">进入直播间</a>
+        <a class="btn btn-ghost" href="#join">申请开播</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,280+</b><span>今日在线直播间</span></div>
+        <div><b>860 万</b><span>日均互动人次</span></div>
+        <div><b>32 类</b><span>直播内容分区</span></div>
+        <div><b>24h</b><span>全时段轮播</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://picsum.photos/seed/liujianfang-stage/900/675" alt="六间房直播秀场舞台，主播在灯光下进行才艺演出">
+      <span class="live-badge"><i></i>直播中</span>
+      <div class="visual-caption">
+        <strong>国风民乐专场 · 每周三 21:00</strong>
+        <small>六间房直播 · 才艺主播连麦合奏现场</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Live Rooms</span>
+      <h2>正在开播的六间房直播间</h2>
+      <p>按内容分区浏览，点击标签可筛选喜欢的直播类型；每张卡片都实时反映在线人气与互动状态。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="music">音乐才艺</button>
+      <button class="chip" data-filter="dance">舞蹈表演</button>
+      <button class="chip" data-filter="talk">聊天互动</button>
+      <button class="chip" data-filter="folk">国风戏曲</button>
+      <div class="search-box">
+        <input type="search" id="roomSearch" placeholder="搜索主播或分区…" aria-label="搜索直播间">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="grid-3" id="roomGrid">
+
+      <article class="room" data-cat="music" data-name="沈鹿 摇滚弹唱">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room1/640/400" alt="六间房直播音乐才艺主播沈鹿抱着吉他进行弹唱">
+          <span class="tag-live">直播中</span><span class="tag-cat">音乐才艺</span>
+        </div>
+        <div class="room-body">
+          <h3>沈鹿的深夜弹唱间</h3>
+          <p>偏民谣与轻摇滚的弹唱主播，每晚十点开播，常驻曲目包含原创与翻唱点歌台。</p>
+          <div class="room-meta"><span>在线 2.3 万</span><span>粉丝团 4.1 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="8421">♡ 点赞 8421</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="room" data-cat="dance" data-name="叶蓁 现代舞">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room2/640/400" alt="六间房直播舞蹈表演主播叶蓁在镜面舞台表演现代舞">
+          <span class="tag-live">直播中</span><span class="tag-cat">舞蹈表演</span>
+        </div>
+        <div class="room-body">
+          <h3>叶蓁的镜面舞台</h3>
+          <p>现代舞与街舞编排教学，直播间内会同步拆解动作口令，适合想跟练的观众。</p>
+          <div class="room-meta"><span>在线 1.6 万</span><span>粉丝团 2.7 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="6207">♡ 点赞 6207</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="room" data-cat="talk" data-name="老周 夜谈">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room3/640/400" alt="六间房直播聊天互动主播老周在麦克风前与观众夜谈">
+          <span class="tag-live">直播中</span><span class="tag-cat">聊天互动</span>
+        </div>
+        <div class="room-body">
+          <h3>老周的城市夜谈</h3>
+          <p>不设话题限制的连麦聊天，观众可举手提问，主播会挑选留言逐条回应。</p>
+          <div class="room-meta"><span>在线 9800</span><span>粉丝团 1.9 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="4870">♡ 点赞 4870</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="room" data-cat="folk" data-name="苏云锦 昆曲">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room4/640/400" alt="六间房直播国风戏曲主播苏云锦身着戏服演唱昆曲">
+          <span class="tag-live">直播中</span><span class="tag-cat">国风戏曲</span>
+        </div>
+        <div class="room-body">
+          <h3>云锦梨园 · 昆曲专场</h3>
+          <p>每周固定场次分享昆曲身段与水磨腔，六间房直播为其保留了原声码率通道。</p>
+          <div class="room-meta"><span>在线 1.2 万</span><span>粉丝团 3.3 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="7345">♡ 点赞 7345</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="room" data-cat="music" data-name="林九 钢琴">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room5/640/400" alt="六间房直播钢琴主播林九在室内演奏古典曲目">
+          <span class="tag-live">直播中</span><span class="tag-cat">音乐才艺</span>
+        </div>
+        <div class="room-body">
+          <h3>林九的客厅钢琴</h3>
+          <p>以古典小品与影视配乐为主的钢琴独奏，适合安静聆听的固定听众群体。</p>
+          <div class="room-meta"><span>在线 8700</span><span>粉丝团 1.5 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="5312">♡ 点赞 5312</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="room" data-cat="talk" data-name="小满 情感连线">
+        <div class="room-thumb">
+          <img src="https://picsum.photos/seed/ljf-room6/640/400" alt="六间房直播聊天主播小满在柔光环境下与观众互动连线">
+          <span class="tag-live">直播中</span><span class="tag-cat">聊天互动</span>
+        </div>
+        <div class="room-body">
+          <h3>小满的晚间连线</h3>
+          <p>情感陪伴与日常分享为主，直播间提供连麦排队机制，保证每位观众都有上麦机会。</p>
+          <div class="room-meta"><span>在线 1.4 万</span><span>粉丝团 2.2 万</span></div>
+        </div>
+        <div class="room-actions">
+          <button class="act like-btn" data-base="6033">♡ 点赞 6033</button>
+          <button class="act save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Platform</span>
+      <h2>六间房直播的四个核心体验</h2>
+      <p>直播平台的价值不只在画面清晰，更在于互动是否顺畅、主播是否被看见、观众是否愿意停留。六间房直播围绕这三点打磨了完整的直播链路。</p>
+    </div>
+    <div class="feature-grid">
+      <div class="panel">
+        <div class="panel-icon">🎧</div>
+        <h3>高清稳定推流</h3>
+        <p>六间房直播采用自适应码率推流，弱网环境自动降档而不中断画面；音乐与戏曲类直播间额外保留原声通道，让嗓音细节与乐器泛音不被过度压缩。</p>
+      </div>
+      <div class="panel">
+        <div class="panel-icon">💬</div>
+        <h3>弹幕与连麦双通道</h3>
+        <p>文字弹幕承担高频互动，语音连麦负责深度交流。观众可先通过点赞积攒麦位热度，再申请上麦，既保证节奏可控，也避免直播间被杂音打扰。</p>
+      </div>
+      <div class="panel">
+        <div class="panel-icon">🏆</div>
+        <h3>实时榜单与扶持</h3>
+        <p>人气榜、才艺榜、新人榜同时运行，新主播开播前七天进入新人榜池，获得更高曝光权重。榜单每日零点结算，数据对主播完全透明可见。</p>
+      </div>
+      <div class="panel">
+        <div class="panel-icon">🛡️</div>
+        <h3>内容安全与秩序</h3>
+        <p>六间房直播配备人工巡查与智能识别双重审核，禁言、踢出、举报反馈均可即时生效；未成年人不予开播，礼物消费设有冷静期提醒。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rank">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Ranking</span>
+      <h2>本周六间房直播人气榜</h2>
+      <p>榜单综合观众停留时长、互动频率与礼物指数加权计算，每周一更新一次，用于展示六间房直播生态中的代表性主播。</p>
+    </div>
+    <div class="rank-list">
+      <div class="rank-row"><span class="rank-no">1</span><span class="rank-name">苏云锦 · 昆曲专场<small>国风戏曲 · 周场均停留 38 分钟</small></span><span class="rank-score">98,720</span></div>
+      <div class="rank-row"><span class="rank-no">2</span><span class="rank-name">沈鹿 · 深夜弹唱间<small>音乐才艺 · 翻唱点歌台人气最高</small></span><span class="rank-score">94,510</span></div>
+      <div class="rank-row"><span class="rank-no">3</span><span class="rank-name">叶蓁 · 镜面舞台<small>舞蹈表演 · 跟练弹幕量领先</small></span><span class="rank-score">89,340</span></div>
+      <div class="rank-row"><span class="rank-no">4</span><span class="rank-name">林九 · 客厅钢琴<small>音乐才艺 · 安静收听型直播间</small></span><span class="rank-score">81,060</span></div>
+      <div class="rank-row"><span class="rank-no">5</span><span class="rank-name">老周 · 城市夜谈<small>聊天互动 · 连麦排队最长</small></span><span class="rank-score">76,285</span></div>
+      <div class="rank-row"><span class="rank-no">6</span><span class="rank-name">小满 · 晚间连线<small>聊天互动 · 新人主播成长最快</small></span><span class="rank-score">71,904</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Stories</span>
+      <h2>六间房直播背后的生态观察</h2>
+      <p>当秀场直播进入精细化运营阶段，观众、主播与平台之间的关系正在被重新定义。</p>
+    </div>
+    <div class="grid-2">
+      <div class="article">
+        <h3>为什么观众愿意长期停留在同一个直播间</h3>
+        <p>在六间房直播的观众行为数据中，复访率最高的直播间往往并非人气榜顶端的房间，而是那些形成了固定节奏的直播间。主播每晚在相近时间出现，开场白与结束曲固定，观众于是获得了一种类似"赴约"的心理预期。这种预期带来的黏性，远比一次性的榜单冲高更稳定。</p>
+        <p>六间房直播因此鼓励主播建立节目单制度：把一周的直播内容提前公布，明确哪一天是点歌专场、哪一天是连麦互动。观众知道什么时候来，主播也知道该准备什么，双方的时间投入都变得更有效率。这种看似朴素的安排，实际上是平台长期运营中最有价值的基础设施。</p>
+      </div>
+      <div class="article">
+        <h3>长尾才艺直播间的价值被低估了吗</h3>
+        <p>昆曲、古琴、手工艺、方言脱口秀这类内容，在六间房直播的流量结构中并不占主导，但它们的观众质量极高。以苏云锦的昆曲专场为例，观众平均停留时长接近四十分钟，弹幕中讨论唱腔、身段与典故的比例明显高于普通才艺直播间。这类观众带来的不仅是停留数据，还有对内容本身的持续追问。</p>
+        <p>六间房直播在分区设置上为小众才艺保留了独立入口，避免它们被主流品类淹没。平台测算显示，虽然长尾分区贡献的礼物收入占比有限，但它们承担了平台内容多样性的责任，也为主播提供了差异化的成长路径——不必与弹唱、舞蹈正面竞争，同样能够积累稳定的核心观众。</p>
+      </div>
+      <div class="article">
+        <h3>直播间的秩序如何被共同维护</h3>
+        <p>一个健康的直播间需要三方共同维护秩序。六间房直播把大部分管理权限下放给主播与房管：主播可以设置敏感词过滤、开启慢速发言、限制连续刷屏；房管则负责欢迎新观众、解释房间规则、处理轻度冲突。平台保留最终裁决权，对违规内容做到可追溯、可申诉。</p>
+        <p>这套机制的成效在数据上有所体现：启用房管制度的直播间，观众举报率平均下降三成以上，主播的日均开播时长反而有所提升。原因并不复杂——秩序成本由多个人分担之后，主播可以把精力重新放回表演本身，观众也更愿意留下来说话。</p>
+      </div>
+      <div class="article">
+        <h3>从观众到主播的距离有多远</h3>
+        <p>六间房直播的后台统计显示，相当一部分主播在开播之前就是平台的长期观众。他们对直播间的节奏、发言习惯与常见互动方式已经非常熟悉，因此开播时的适应成本很低。平台为此设计了"观众—连麦嘉宾—正式主播"的三段式路径：先通过连麦试音，再以嘉宾身份参与他人直播间，最后独立开播。</p>
+        <p>这条路径降低了新人门槛，也让内容供给更加自然。新人主播不必一开始就独自面对空房间，可以在已有观众基础的直播间里积累最初的支持者。六间房直播在新人榜之外，还为完成成长路径的主播提供一次首页推荐位，帮助他们完成从"被看见"到"被记住"的跨越。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于六间房直播的常见问题</h2>
+      <p>以下问题整理自观众与主播在开播、观看过程中最常提出的疑问。</p>
+    </div>
+
+    <details class="faq-item" open>
+      <summary>六间房直播需要注册账号才能观看吗？</summary>
+      <div class="faq-body">未登录状态下可以浏览直播间列表并观看直播画面，但弹幕发言、点赞、收藏与加入粉丝团需要登录账号。登录后系统会同步你的收藏与关注列表，换设备观看时无需重新查找房间。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>在六间房直播开播需要准备什么设备？</summary>
+      <div class="faq-body">手机端开播只需要一部支持摄像头的智能手机与稳定网络；如进行才艺表演，建议增配外接麦克风与补光灯，音质与画面层次会有明显提升。电脑端推荐有线网络与独立声卡，适合乐器演奏与钢琴类直播。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>直播间连麦排队是怎么运作的？</summary>
+      <div class="faq-body">观众点击申请上麦后进入候位序列，主播可在后台查看排队名单并选择放行。部分直播间设置了热度门槛，需要积累一定点赞量才能进入队列。轮到你时系统会推送提示，超时未上麦将自动跳过。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>粉丝团和普通关注有什么区别？</summary>
+      <div class="faq-body">关注只是订阅主播的开播提醒，粉丝团则需要主动加入并参与日常互动，会显示专属等级标识。粉丝团成员在连麦排队、活动报名与礼物返场中享有优先权，也更容易被主播在直播间中记住。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>遇到不良内容或骚扰如何快速处理？</summary>
+      <div class="faq-body">直播间内可直接对具体发言执行举报，选择骚扰、违规广告或不当内容等类别，平台会在审核后反馈处理结果。如果情况紧急，可以联系该房间房管立即处理；主播自身也可对单个观众禁言或移出房间。</div>
+    </details>
+  </div>
+</section>
+
+<section id="join">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>加入六间房直播，开始你的第一场直播</h2>
+        <p>无论你是唱歌、跳舞、乐器演奏，还是想把家乡的戏曲与手艺介绍给更多人，六间房直播都能为你提供一个稳定的舞台。提交入驻申请后，运营团队会在两个工作日内联系你，并协助完成设备调试与首播安排。</p>
+        <form class="cta-form" id="joinForm">
+          <input type="text" id="joinName" placeholder="你的主播昵称" aria-label="主播昵称" required>
+          <input type="text" id="joinCat" placeholder="擅长内容，如弹唱/舞蹈/戏曲" aria-label="擅长内容" required>
+          <button class="btn btn-primary" type="submit">提交入驻申请</button>
+        </form>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/ljf-join/640/480" alt="六间房直播主播在麦克风与环形灯前准备开播" style="border-radius:18px">
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>六间房直播</h4>
+        <p>以秀场才艺与互动连麦为核心的在线直播平台，让每一位有表达欲的主播都能找到属于自己的观众。</p>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#rooms">音乐才艺直播</a></li>
+          <li><a href="#rooms">舞蹈表演直播</a></li>
+          <li><a href="#rooms">国风戏曲直播</a></li>
+          <li><a href="#rooms">聊天互动直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>平台服务</h4>
+        <ul>
+          <li><a href="#join">主播入驻申请</a></li>
+          <li><a href="#rank">主播人气榜单</a></li>
+          <li><a href="#features">直播间管理工具</a></li>
+          <li><a href="#faq">帮助与常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#join">运营团队联系</a></li>
+          <li><a href="#faq">内容安全反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 六间房直播 · 保留所有权利</span>
+      <span>秀场才艺直播 · 互动连麦 · 粉丝团与主播榜单</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var rooms = document.querySelectorAll('.room');
+  var activeFilter = 'all';
+  function applyFilter(){
+    var kw = document.getElementById('roomSearch').value.trim().toLowerCase();
+    var visible = 0;
+    rooms.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var hint = document.getElementById('searchHint');
+    if(kw || activeFilter !== 'all'){
+      hint.textContent = visible > 0 ? '已为「' + (kw || '所选分区') + '」筛选出 ' + visible + ' 个直播间。' : '暂无匹配的直播间，试试其他主播或分区名称。';
+    } else {
+      hint.textContent = '';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  document.getElementById('roomSearch').addEventListener('input', applyFilter);
+  document.getElementById('roomSearch').addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♡ 点赞 ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '♥ 已赞 ' + (base + 1);
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏该直播间');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，开播时会提醒你');
+      }
+    });
+  });
+
+  /* 入驻表单 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var cat = document.getElementById('joinCat').value.trim();
+    if(!name || !cat){ showToast('请完整填写昵称与擅长内容'); return; }
+    showToast('申请已提交，运营团队将联系「' + name + '」');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
